@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>autonomous_drone</name>
+  <version>0.1.0</version>
+  <description>Offboard control, teleoperation and obstacle avoidance scripts for PX4 drones, using MAVROS.</description>
+  <maintainer email="37473401+Matnay@users.noreply.github.com">Pranay Mathur</maintainer>
+  <!-- The repository has no licence file yet. -->
+  <license>Not specified</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>mavros</exec_depend>
+  <exec_depend>mavros_msgs</exec_depend>
+  <exec_depend>rospy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend condition="$ROS_PYTHON_VERSION == 2">python-numpy</exec_depend>
+  <exec_depend condition="$ROS_PYTHON_VERSION == 3">python3-numpy</exec_depend>
+  <exec_depend condition="$ROS_PYTHON_VERSION == 2">python-pygame</exec_depend>
+  <exec_depend condition="$ROS_PYTHON_VERSION == 3">python3-pygame</exec_depend>
+</package>
